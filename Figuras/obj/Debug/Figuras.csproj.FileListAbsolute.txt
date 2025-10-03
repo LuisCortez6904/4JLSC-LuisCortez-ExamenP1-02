@@ -1,0 +1,16 @@
+C:\Users\luisp\source\repos\Figuras\Figuras\bin\Debug\Figuras.exe.config
+C:\Users\luisp\source\repos\Figuras\Figuras\bin\Debug\Figuras.exe
+C:\Users\luisp\source\repos\Figuras\Figuras\bin\Debug\Figuras.pdb
+C:\Users\luisp\source\repos\Figuras\Figuras\obj\Debug\Figuras.csproj.AssemblyReference.cache
+C:\Users\luisp\source\repos\Figuras\Figuras\obj\Debug\Figuras.csproj.CoreCompileInputs.cache
+C:\Users\luisp\source\repos\Figuras\Figuras\obj\Debug\Figuras.exe
+C:\Users\luisp\source\repos\Figuras\Figuras\obj\Debug\Figuras.pdb
+C:\Users\luisp\source\repos\Figuras\Figuras\obj\Debug\Figuras.exe.config
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\bin\Debug\Figuras.exe.config
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\bin\Debug\Figuras.exe
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\bin\Debug\Figuras.pdb
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\obj\Debug\Figuras.csproj.AssemblyReference.cache
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\obj\Debug\Figuras.exe.config
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\obj\Debug\Figuras.csproj.CoreCompileInputs.cache
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\obj\Debug\Figuras.exe
+C:\Users\luisp\source\repos\4JLSC-LuisCortez-ExamenP1-02\Figuras\obj\Debug\Figuras.pdb
